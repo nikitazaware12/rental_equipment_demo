@@ -1,0 +1,1 @@
+tailwind.config={theme:{extend:{fontFamily:{sans:["Figtree","Inter","system-ui","sans-serif"]},colors:{primary:{DEFAULT:"#0f5c5c",dark:"#0b4547",soft:"#d6ecec"},secondary:{DEFAULT:"#2f7f86",soft:"#e6f2f3"},accent:"#e0a526"}}}};
